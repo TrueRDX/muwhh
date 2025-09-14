@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tanu Love Letter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      height: 100vh;
+      overflow-y: auto;
+      background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+      position: relative;
+      color: #fff;
+    }
+
+    /* Floating hearts */
+    .heart, .sparkle {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      transform: rotate(-45deg);
+      animation: float 6s infinite linear;
+    }
+
+    .heart::before, .heart::after {
+      content: "";
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background-color: rgba(255, 255, 255, 0.7);
+      border-radius: 50%;
+    }
+    .heart::before { top: -10px; left: 0; }
+    .heart::after { left: 10px; top: 0; }
+
+    .sparkle {
+      width: 6px;
+      height: 6px;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.8;
+      animation: sparkleAnim 4s infinite linear;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) rotate(-45deg); opacity: 1; }
+      100% { transform: translateY(-1200px) rotate(-45deg); opacity: 0; }
+    }
+
+    @keyframes sparkleAnim {
+      0%, 100% { opacity: 0.8; transform: translateY(0) scale(1);}
+      50% { opacity: 0.2; transform: translateY(-500px) scale(0.5);}
+    }
+
+    /* Paragraph container */
+    .paragraph-container {
+      position: relative;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 30px;
+      backdrop-filter: blur(15px);
+      box-shadow: 0 0 50px rgba(255,255,255,0.3);
+      border: 3px solid rgba(255,255,255,0.3);
+      font-size: 1.2rem;
+      line-height: 2rem;
+      text-align: justify;
+      color: #fff;
+    }
+
+    .paragraph-container span {
+      display: block;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 5px #fff, 0 0 10px #ff6b81, 0 0 20px #ff6b81; }
+      100% { text-shadow: 0 0 10px #fff, 0 0 20px #ff6b81, 0 0 30px #ff3366; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio autoplay loop>
+    <source src="https://files.catbox.moe/tnncyj.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Floating hearts -->
+  <div class="heart" style="left: 5%; animation-duration: 5s;"></div>
+  <div class="heart" style="left: 25%; animation-duration: 7s;"></div>
+  <div class="heart" style="left: 50%; animation-duration: 6s;"></div>
+  <div class="heart" style="left: 75%; animation-duration: 8s;"></div>
+  <div class="heart" style="left: 90%; animation-duration: 5.5s;"></div>
+
+  <!-- Sparkles -->
+  <div class="sparkle" style="left:10%; animation-duration:3s;"></div>
+  <div class="sparkle" style="left:60%; animation-duration:5s;"></div>
+  <div class="sparkle" style="left:30%; animation-duration:4s;"></div>
+  <div class="sparkle" style="left:80%; animation-duration:6s;"></div>
+
+  <!-- Paragraph -->
+  <div class="paragraph-container">
+    My dear Tanu, every moment I spend thinking about you feels like I am wrapped in the most delicate and beautiful dream, a dream where the world fades away, leaving only the warmth of your presence, the soft light of your smile, and the gentle echo of your laughter. From the very first time our paths crossed, I knew that you were extraordinary, that there was a magic in your being that no words could ever fully capture, yet here I am, trying, hoping that somehow my heart can speak what my lips may fail to express. You are not just the girl I adore; you are the light that paints colors into my world, the melody that lingers softly in my soul, and the rhythm that guides my every heartbeat. Your laughter is my favorite song, the way your eyes shine when you are happy is a sunrise I want to wake up to every day, and the gentleness of your voice is the comfort I crave in the quiet moments when the world feels heavy. Tanu, I want you to know that loving you is not just an emotion for me—it is a promise, a vow, a sacred choice I make every day with every beat of my heart. I promise to stand beside you through every storm, to be the shoulder you lean on when life feels overwhelming, and to hold your hand when you need to feel that you are never alone. I promise to celebrate your victories as if they were my own, to cheer for you when the world doubts you, and to remind you, always, of the unstoppable brilliance you carry within yourself. Every smile you share, every tear you shed, every little quirk and nuance that makes you undeniably you, I want to treasure, because loving you is not about the grand gestures alone—it is about the quiet moments, the subtle exchanges, the tiny details that make your heart mine to protect. You have a way of turning ordinary days into unforgettable memories, a way of making simple conversations feel like poetry, and a way of looking at me that makes everything else disappear. I fall in love with you more deeply every single day, not just with who you are, but with how being with you transforms me into the best version of myself, making me kinder, more patient, and infinitely more grateful for the gift of having you in my life. Tanu, I want to promise you not just my love, but my dedication, my honesty, and my unwavering belief in us. I promise that no matter how far life may take us, I will always find my way back to you, because home, for me, is wherever you are. I want to cherish your dreams as fervently as my own, to nurture your passions, and to be your biggest supporter in every path you choose, knowing that your happiness is the most precious treasure I could ever hope to hold. Your presence is like a soft light in the darkest room, your words are a balm to my restless mind, and your touch is a reminder that love is both gentle and fierce, tender yet unbreakable. I promise to love you in ways both grand and subtle, to surprise you with affection when you least expect it, and to create memories with you that will linger long after time has passed. I want to laugh with you until our stomachs ache, to hold you close when the nights feel lonely, to dance with you in the rain, and to sit in silence beside you, feeling the comfort of simply existing together. Tanu, every promise I make is rooted in the truth of my heart—that I am yours completely, without hesitation, without doubt, without condition. I will celebrate every facet of you, every strength and vulnerability, every quiet confidence and every fleeting moment of insecurity, because all of it makes you the remarkable person I adore more than anything. I want to be the reason for your smile when life seems heavy, the reason for your calm when storms rage around you, and the reason you feel loved every single day. Tanu, you are poetry in motion, a masterpiece that I could spend a lifetime admiring, and even then, I would only begin to understand the depth of your beauty, your warmth, and your heart. I promise to listen when you need to speak, to hold your silence when words fail, and to always honor the sacred trust of your love. I will fight for us when life tries to pull us apart, and I will nurture us when love feels fragile, knowing that what we share is worth every effort, every tear, every sleepless night. You are my forever thought, my whispered prayer, my constant inspiration, and my greatest joy.
+  </div>
+
+</body>
+</html>
